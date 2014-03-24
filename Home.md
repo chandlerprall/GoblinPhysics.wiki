@@ -1,1 +1,1 @@
-(Changelog)[https://github.com/chandlerprall/GoblinPhysics/wiki/Changelog]
+[Changelog](https://github.com/chandlerprall/GoblinPhysics/wiki/Changelog)
