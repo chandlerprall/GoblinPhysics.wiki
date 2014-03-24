@@ -1,1 +1,1 @@
-Welcome to the GoblinPhysics wiki!
+(Changelog)[https://github.com/chandlerprall/GoblinPhysics/wiki/Changelog]
