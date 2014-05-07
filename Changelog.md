@@ -1,3 +1,7 @@
+# v0.3
+* Compound shapes
+* Ray casting
+
 # v0.2
 * Cone, Cylinder, and Plane shapes
 * Reworked the BoxSphere collision detector to support case where sphere's center is inside the box
