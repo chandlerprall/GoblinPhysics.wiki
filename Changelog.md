@@ -1,8 +1,9 @@
-### v0.4(in development)
+### v0.4
 * Ray casting against compound shapes
 * Compound shapes have proper inertia tensors
 * Corrected friction constraint model
 * Rewrote constraint solver
+* Reusing simplex vertices in GJK/EPA [optimization]
 
 ### v0.3
 * Compound shapes
