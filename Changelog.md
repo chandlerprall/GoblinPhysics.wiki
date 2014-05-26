@@ -1,3 +1,7 @@
+### v0.5 (in progress)
+* Added ray tracing example
+* Fixed errors in ray tracing (incorrect t values, ray-aabb testing)
+
 ### v0.4
 * Ray casting against compound shapes
 * Compound shapes have proper inertia tensors
