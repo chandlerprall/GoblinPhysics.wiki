@@ -1,6 +1,7 @@
 ### v0.5 (in progress)
 * Added ray tracing example
 * Fixed errors in ray tracing (incorrect t values, ray-aabb testing)
+* Event callbacks
 
 ### v0.4
 * Ray casting against compound shapes
