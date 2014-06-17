@@ -2,6 +2,7 @@
 * Added ray tracing example
 * Fixed errors in ray tracing (incorrect t values, ray-aabb testing)
 * Event callbacks
+* Fixed GJK
 
 ### v0.4
 * Ray casting against compound shapes
