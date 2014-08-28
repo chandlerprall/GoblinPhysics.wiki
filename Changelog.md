@@ -1,4 +1,5 @@
 ### v0.5 (in progress)
+* Fixed bug in friction constraint
 * Added ray tracing example
 * Fixed errors in ray tracing (incorrect t values, ray-aabb testing)
 * Event callbacks
