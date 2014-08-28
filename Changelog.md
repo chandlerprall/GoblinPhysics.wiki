@@ -1,4 +1,5 @@
-### v0.5 (in progress)
+### v0.5
+* Constraints (Weld, Revolute, Slider)
 * Fixed bug in friction constraint
 * Added ray tracing example
 * Fixed errors in ray tracing (incorrect t values, ray-aabb testing)
