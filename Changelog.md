@@ -1,3 +1,8 @@
+### v0.6 (in development)
+* Velocity damping
+* Constraint solver warm starting
+* Fixed event system
+
 ### v0.5
 * Constraints (Weld, Revolute, Slider)
 * Fixed bug in friction constraint
