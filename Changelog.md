@@ -1,7 +1,9 @@
 ### v0.6 (in development)
+* ConvexShape
 * Velocity damping
 * Constraint solver warm starting
 * Fixed event system
+* Replaced gl-matrix with custom math library
 
 ### v0.5
 * Constraints (Weld, Revolute, Slider)
