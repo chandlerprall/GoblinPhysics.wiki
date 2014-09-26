@@ -1,4 +1,4 @@
-### v0.6 (in development)
+### v0.6
 * ConvexShape
 * Velocity damping
 * Constraint solver warm starting
