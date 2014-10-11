@@ -1,3 +1,7 @@
+### v0.7 (in development)
+* Collision masking/filtering
+* GJK shape margins
+
 ### v0.6
 * ConvexShape
 * Velocity damping
