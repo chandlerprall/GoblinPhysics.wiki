@@ -1,4 +1,6 @@
 ### v0.7 (in development)
+* MeshShape (concave/triangle meshes)
+* ConvexShape properly applies mass to inertia tensor 
 * Collision masking/filtering
 * GJK shape margins
 
