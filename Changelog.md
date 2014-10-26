@@ -1,4 +1,5 @@
 ### v0.7 (in development)
+* Added linear and angular velocity factors to `RigidBody`
 * Renamed GjkEpa2 -> GjkEpa, NearPhase -> NarrowPhase, RevoluteConstraint -> PointConstraint
 * MeshShape (concave/triangle meshes)
 * ConvexShape properly applies mass to inertia tensor 
