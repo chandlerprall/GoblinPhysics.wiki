@@ -1,4 +1,4 @@
-### v0.7 (in development)
+### v0.7
 * Fixed bug which prevented a body's mass from being updated
 * Added LineSweptShape
 * Added linear and angular velocity factors to `RigidBody`
