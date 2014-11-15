@@ -100,7 +100,7 @@ Output should look something like
 ```
 
 ### Static objects
-A single falling box doesn't demonstrate much, why not add another one that is fixed in space and doesn't move. A static body is create in the same manner but with its mass set to `Infinity`. _**note** if you are accustomed to using a mass of `0` for static objects you may continue to do so in Goblin, but if you access `static_body.mass` it will return `Infinity` instead of `0`_
+A single falling box doesn't demonstrate much; why not add another one that is fixed in space and doesn't move. A static body is created in the same manner but with its mass set to `Infinity`. _**note** if you are accustomed to using a mass of `0` for static objects you may continue to do so in Goblin, but if you access `static_body.mass` it will return `Infinity` instead of `0`_
 ```javascript
 var static_box = new Goblin.RigidBody( box_shape, Infinity );
 static_box.position.set( 0, -5, 0 ); // Set the static box's position 5 units down
