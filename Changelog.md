@@ -1,3 +1,8 @@
+### v0.8 (in development)
+* Changed build system to Gulp
+* Comprehensive collision events
+* Added GhostBody for collision detection without response
+
 ### v0.7
 * Fixed bug which prevented a body's mass from being updated
 * Added LineSweptShape
