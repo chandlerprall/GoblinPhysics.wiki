@@ -1,5 +1,22 @@
 Constraints are used to constrain linear and/or angular velocity between an object and the world or between two objects. When constraining motion for a single body instead of a two-body pair, omit the `object_b` parameters found in the below examples. Constraint details involving positions & vectors are given relative to the objects themselves, not in world coordinates.
 
+Every constraint has these base properties:
+
+* **factor** a scalar value `0.0 - 1.0` (default `1.0`) used to scale back a constraint, lower values create softer constraints
+* **last_impulse** a `Vector3` specifying how much work this constraint had to perform in the last simulation step
+* **breaking_threshold** a scalar value (default `0.0`) that when > 0.0 specifies how much force a constraint may exert before breaking (disabling itself)
+
+In addition, if a constraint has a `breaking_threshold` and "breaks" during the course of the simulation, the constraint will fire a `deactivate` event:
+
+```javascript
+constraint.addListener(
+	'deactivate',
+	function() {
+		// the constraint's breaking_threshold was reached and the constraint has been deactivated
+	}
+);
+```
+
 ## Point Constraint
 The `PointConstraint` restricts an object's linear motion at a point but allows angular motion. An example use is a trailer hitch, where a vehicle and trailer are connected at a point that freely allows rotation.
 
