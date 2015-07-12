@@ -1,7 +1,10 @@
-### v0.8 (in development)
+### v0.8
 * Changed build system to Gulp
 * Comprehensive collision events
 * Added GhostBody for collision detection without response
+* Added HingeConstraint
+* Added Sweep-And-Prune (SAP) broadphase
+* Improve friction and slider constraint models
 
 ### v0.7
 * Fixed bug which prevented a body's mass from being updated
