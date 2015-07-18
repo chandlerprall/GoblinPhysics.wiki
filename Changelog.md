@@ -1,7 +1,7 @@
 ### v0.8.1
-* Fixed two bugs in SAPBroadphase where it ignored collision masks and incorrectly removed bodies #51 #52
-* Fixed bug in BasicBroadphase where it attempted to call a non-existent method #50
-* Fixed edge-case bug in Vector3.makeOrthogonal #49
+* Fixed two bugs in SAPBroadphase where it ignored collision masks and incorrectly removed bodies [#51](https://github.com/chandlerprall/GoblinPhysics/issues/51) [#52](https://github.com/chandlerprall/GoblinPhysics/issues/52)
+* Fixed bug in BasicBroadphase where it attempted to call a non-existent method [#50](https://github.com/chandlerprall/GoblinPhysics/issues/50)
+* Fixed edge-case bug in Vector3.makeOrthogonal [#49](https://github.com/chandlerprall/GoblinPhysics/issues/49)
 
 ### v0.8
 * Changed build system to Gulp
