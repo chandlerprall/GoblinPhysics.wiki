@@ -1,4 +1,4 @@
-### v0.9 (in development)
+### v0.9
 * Add MeshShape/MeshShape collision detection [#45] (https://github.com/chandlerprall/GoblinPhysics/issues/45)
 * Allow `MeshShape` to be a child of `CompoundShape` [#44](https://github.com/chandlerprall/GoblinPhysics/issues/44)
 
