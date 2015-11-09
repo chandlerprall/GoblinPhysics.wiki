@@ -12,7 +12,7 @@ List of built-in constraints and their usage.
 [Collision Events](https://github.com/chandlerprall/GoblinPhysics/wiki/Collision-Events)
 Three built-in events for a contact point lifecycle.
 
-[Collision Masking/Filtering](https://github.com/chandlerprall/GoblinPhysics/wiki/Collising-Masking)
+[Collision Masking/Filtering](https://github.com/chandlerprall/GoblinPhysics/wiki/Collision-Masking)
 Configure a rigid body to only **or** never collide with specific bodies
 
 [Changelog](https://github.com/chandlerprall/GoblinPhysics/wiki/Changelog)
