@@ -1,8 +1,8 @@
 ### v0.10 - in development
-* Increase rate of contact resolution [#56]
+* Increase rate of contact resolution [#56](https://github.com/chandlerprall/GoblinPhysics/issues/56)
 
 ### v0.9.1
-* Attach Goblin to web worker's `self` context if present. [#54]
+* Attach Goblin to web worker's `self` context if present. [#54](https://github.com/chandlerprall/GoblinPhysics/issues/54)
 
 ### v0.9
 * Add MeshShape/MeshShape collision detection [#45] (https://github.com/chandlerprall/GoblinPhysics/issues/45)
