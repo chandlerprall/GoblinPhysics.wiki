@@ -1,3 +1,9 @@
+### v0.10 - in development
+* Increase rate of contact resolution [#56]
+
+### v0.9.1
+* Attach Goblin to web worker's `self` context if present. [#54]
+
 ### v0.9
 * Add MeshShape/MeshShape collision detection [#45] (https://github.com/chandlerprall/GoblinPhysics/issues/45)
 * Allow `MeshShape` to be a child of `CompoundShape` [#44](https://github.com/chandlerprall/GoblinPhysics/issues/44)
