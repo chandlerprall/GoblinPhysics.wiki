@@ -1,5 +1,6 @@
 ### v0.10 - in development
 * Increase rate of contact resolution [#56](https://github.com/chandlerprall/GoblinPhysics/issues/56)
+* Optimize creation of contact/friction constrations [#13](https://github.com/chandlerprall/GoblinPhysics/issues/13)
 
 ### v0.9.1
 * Attach Goblin to web worker's `self` context if present. [#54](https://github.com/chandlerprall/GoblinPhysics/issues/54)
