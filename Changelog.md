@@ -1,6 +1,7 @@
 ### v0.10 - in development
 * Increase rate of contact resolution [#56](https://github.com/chandlerprall/GoblinPhysics/issues/56)
 * Optimize creation of contact/friction constrations [#13](https://github.com/chandlerprall/GoblinPhysics/issues/13)
+* When removing a rigid body, clean up references to it [#57](https://github.com/chandlerprall/GoblinPhysics/issues/57)
 
 ### v0.9.1
 * Attach Goblin to web worker's `self` context if present. [#54](https://github.com/chandlerprall/GoblinPhysics/issues/54)
@@ -8,7 +9,6 @@
 ### v0.9
 * Add MeshShape/MeshShape collision detection [#45] (https://github.com/chandlerprall/GoblinPhysics/issues/45)
 * Allow `MeshShape` to be a child of `CompoundShape` [#44](https://github.com/chandlerprall/GoblinPhysics/issues/44)
-* When removing a rigid body, clean up references to it [#57](https://github.com/chandlerprall/GoblinPhysics/issues/57)
 
 ### v0.8.1
 * Fixed two bugs in SAPBroadphase where it ignored collision masks and incorrectly removed bodies [#51](https://github.com/chandlerprall/GoblinPhysics/issues/51) [#52](https://github.com/chandlerprall/GoblinPhysics/issues/52)
