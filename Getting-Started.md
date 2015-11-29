@@ -25,7 +25,7 @@ var Goblin = require( 'goblinphysics' );
 ### Creating the world
 Goblin simulates physics inside of a `World`. This is an object which holds all of the active physics bodies, enforces constraints, and provides an interface for ray casting. To create a new `World` you must specify a Broadphase, Narrowphase, and Solver. Currently there is only one choice for each of these.
 ```javascript
-var world = new Goblin.World( new Goblin.BasicBroadphase(), new Goblin.NarrowPhase(), new Goblin.IterativeSolver() );
+var world = new Goblin.World( new Goblin.SAPBroadphase(), new Goblin.NarrowPhase(), new Goblin.IterativeSolver() );
 ```
 
 ### Adding a rigid body
@@ -47,7 +47,7 @@ world.step( 1 / 60 );
 ### Getting output
 Because Goblin doesn't have any built-in method to visualize the objects in a `World`, we can instead create an event listener that is called after every step and use that to display the box's position. The entire script so far looks like
 ```javascript
-var world = new Goblin.World( new Goblin.BasicBroadphase(), new Goblin.NarrowPhase(), new Goblin.IterativeSolver() );
+var world = new Goblin.World( new Goblin.SAPBroadphase(), new Goblin.NarrowPhase(), new Goblin.IterativeSolver() );
 
 var box_shape = new Goblin.BoxShape( 0.5, 0.5, 0.5 ), // dimensions are half width, half height, and half depth, or a box 1x1x1
     mass = 5,
