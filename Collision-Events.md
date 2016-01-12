@@ -5,7 +5,7 @@ A _speculativeContact_ event is fired when two bodies are determined to be in co
 
 ```javascript
 body = new Goblin.RigidBody(someShape, someMass);
-body.on(
+body.addListener(
     'speculativeContact',
     function( other_body, contact ) {
         if ( contact.penetration_depth < 0.5 ) {
@@ -21,7 +21,7 @@ A `contact` event is emitted when two bodies come in contact and nothing has can
 
 ```javascript
 body = new Goblin.RigidBody(someShape, someMass);
-body.on(
+body.addListener(
     'contact',
     function( other_body, contact ) {
         // this body has come in `contact with` other_body and the details are provided by `contact`
@@ -34,7 +34,7 @@ The `endContact` event is fired when a particular contact point between two obje
 
 ```javascript
 body = new Goblin.RigidBody(someShape, someMass);
-body.on(
+body.addListener(
     'endContact',
     function( other_body ) {
         // this body has lost a contact point with `other_body`
