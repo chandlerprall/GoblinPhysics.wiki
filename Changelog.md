@@ -3,6 +3,9 @@
 * Optimize creation of contact/friction constraints [#13](https://github.com/chandlerprall/GoblinPhysics/issues/13)
 * When removing a rigid body, clean up references to it [#57](https://github.com/chandlerprall/GoblinPhysics/issues/57)
 
+### v0.9.2
+* Fixed bug in PointConstraint [#61](https://github.com/chandlerprall/GoblinPhysics/pull/61)
+
 ### v0.9.1
 * Attach Goblin to web worker's `self` context if present. [#54](https://github.com/chandlerprall/GoblinPhysics/issues/54)
 
