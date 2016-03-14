@@ -1,6 +1,6 @@
 ### v0.10 - in development
 * Increase rate of contact resolution [#56](https://github.com/chandlerprall/GoblinPhysics/issues/56)
-* Optimize creation of contact/friction constrations [#13](https://github.com/chandlerprall/GoblinPhysics/issues/13)
+* Optimize creation of contact/friction constraints [#13](https://github.com/chandlerprall/GoblinPhysics/issues/13)
 * When removing a rigid body, clean up references to it [#57](https://github.com/chandlerprall/GoblinPhysics/issues/57)
 
 ### v0.9.1
