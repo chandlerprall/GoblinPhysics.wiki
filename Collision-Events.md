@@ -30,7 +30,20 @@ body.addListener(
 ```
 
 ### endContact
-The `endContact` event is fired when a particular contact point between two objects is no longer valid. This does **not** mean that the bodies are no longer in contact, but that a previously identified contact point between them no longer exists. To determine how many valid contact points exist for a pair of bodies you can either track the count yourself with `contact` and `endContact` or inspect the cached contact points with `world.narrowphase.contact_manifolds.getManifoldForObjects( object_a, object_b );`. The `endContact` event has one parameter which tells you what the other body is.
+The `endContact` event is fired when a particular contact point between two objects is no longer valid. This does **not** mean that the bodies are no longer in contact (see the next event for that information). The `endContact` event has one parameter which tells you what the other body is.
+
+```javascript
+body = new Goblin.RigidBody(someShape, someMass);
+body.addListener(
+    'endContact',
+    function( other_body ) {
+        // this body has lost a contact point with `other_body`
+    }
+);
+```
+
+### endAllContact
+The `endAllContact` event is fired when no more contacts exist between two bodies. Just like `endContact`, the `endAllContact` event has one parameter which tells you what the other body is.
 
 ```javascript
 body = new Goblin.RigidBody(someShape, someMass);
