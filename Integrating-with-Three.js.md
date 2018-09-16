@@ -1,6 +1,6 @@
 By itself Goblin physics doesn't have any kind of graphical output, it only simulates how objects move and react to collisions. To visualize the system you need a way to render the physics world; this example shows how to do so with [Three.js](https://github.com/mrdoob/three.js). You are not limited to using Three.js, but it is a popular and easy to use WebGL library making it a good choice.
 
-Before starting, make sure you have you read the [Getting Started](https://github.com/chandlerprall/GoblinPhysics/wiki/Getting-Started) part of the Goblin wiki.
+Before starting, make sure you have read the [Getting Started](https://github.com/chandlerprall/GoblinPhysics/wiki/Getting-Started) part of the Goblin wiki.
 
 ### The Parts
 To integrate Goblin & Three.js we will need a few things:
