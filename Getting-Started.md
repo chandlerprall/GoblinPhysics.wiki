@@ -81,7 +81,7 @@ setInterval(
     function() {
         world.step( 1 / 60 );
     },
-    1 / 60
+    1000 / 60
 );
 
 /*
